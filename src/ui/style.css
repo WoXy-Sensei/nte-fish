@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: rgba(18, 18, 20, 0.95);
+    color: #e0e0e0;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.drag-region {
+    -webkit-app-region: drag;
+    padding: 6px 12px;
+    font-size: 10px;
+    color: #888;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.content {
+    padding: 0 12px 10px 12px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.status-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    box-shadow: 0 0 6px currentColor;
+}
+
+.indicator.stopped { color: #f85149; background: #f85149; }
+.indicator.idle { color: #d2a8ff; background: #d2a8ff; }
+.indicator.fishing { color: #58a6ff; background: #58a6ff; }
+.indicator.minigame { color: #3fb950; background: #3fb950; }
+.indicator.closing { color: #ff7b72; background: #ff7b72; }
+
+#status-text {
+    font-size: 12px;
+    font-weight: 500;
+    color: #c9d1d9;
+}
+
+#toggle-btn {
+    -webkit-app-region: no-drag;
+    background: #21262d;
+    border: 1px solid rgba(240, 246, 252, 0.1);
+    border-radius: 4px;
+    color: #c9d1d9;
+    padding: 5px 0;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+#toggle-btn:hover {
+    background: #30363d;
+    border-color: rgba(240, 246, 252, 0.2);
+}
+
+#toggle-btn.active {
+    background: #da3633;
+    color: #ffffff;
+    border-color: transparent;
+}
+
+#toggle-btn.active:hover {
+    background: #b32d2a;
+}
+
+.hints {
+    text-align: right;
+}
+
+.hints span {
+    font-size: 9px;
+    color: #6e7681;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    opacity: 0.8;
+}

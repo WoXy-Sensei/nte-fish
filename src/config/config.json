@@ -1,0 +1,27 @@
+{
+  "region": {
+    "x": 565,
+    "y": 72,
+    "width": 800,
+    "height": 18
+  },
+  "colors": {
+    "green": {
+      "lower": { "h": 160, "s": 70, "v": 70 },
+      "upper": { "h": 175, "s": 100, "v": 100 }
+    },
+    "yellow": {
+      "lower": { "h": 45, "s": 30, "v": 60 },
+      "upper": { "h": 65, "s": 65, "v": 100 }
+    }
+  },
+  "thresholds": {
+    "minGreenPixels": 500,
+    "minYellowPixels": 50,
+    "deadzone": 15
+  },
+  "delays": {
+    "scanIntervalMs": 20,
+    "fSpamIntervalMs": 500
+  }
+}
