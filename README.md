@@ -17,21 +17,12 @@ It features a sleek, frameless overlay UI and uses advanced HSV color tracking t
 
 ## 📸 Screenshots
 
-*(Replace the image paths below with actual screenshots of your bot)*
-
 <div align="center">
-  <img src="https://via.placeholder.com/600x300?text=Screenshot+1:+In-Game+Overlay" alt="In-Game Overlay" width="600"/>
+  <img src="./images/ingame.png" alt="In-Game Overlay" width="600"/>
   <br>
-  <em>The sleek, always-on-top transparent UI overlay in action.</em>
 </div>
 
 <br>
-
-<div align="center">
-  <img src="https://via.placeholder.com/600x300?text=Screenshot+2:+Minigame+Vision+Tracking" alt="Minigame Vision Tracking" width="600"/>
-  <br>
-  <em>How the bot sees the game: HSV Color filtering tracking the Turqoise bar and Yellow slider.</em>
-</div>
 
 ---
 
